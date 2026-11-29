@@ -47,3 +47,41 @@ Participantes:
 - Renato Groffe (Microsoft MVP, Docker Captain, Grafana Champion, APIsec U Ambassador MTAC)
 
 Tecnologias e tópicos abordados: **Grafana, Grafana Assistant, OpenTelemetry, Prometheus, Tempo, Loki, Microsoft Azure, Kubernetes, Docker, Containers, DevOps, Observabilidade, Monitoramento, Inteligência Artificial, LLMs, MCP, Agents, Segurança, Cybersegurança...**
+
+---
+
+Acesse este [**link**](/img/) para visualizar todas as fotos das apresentações.
+
+Este evento foi uma parceria entre as comunidades [**Grafana & Friends São Paulo**](https://www.meetup.com/pt-br/grafana-and-friends-sao-paulo/) e [**DEVPIRA**](https://postech.fiap.com.br/).
+
+Formulário utilizado para inscrições: [**Meetup**](https://www.meetup.com/pt-br/grafana-and-friends-sao-paulo/events/316746700/)
+
+Local: **Faculdade Anhanguera Piracicaba - Rua Santa Catarina, 1005 - Água Branca - Piracicaba/SP CEP: 13425-075**
+
+---
+
+![Abertura](img/abertura-01.jpeg)
+
+![Painel 1](img/painel-01.jpeg)
+
+![Painel 2](img/painel-02.jpeg)
+
+![Painel 3](img/painel-03.jpeg)
+
+![Guilherme palestrando 1](img/recap-01.jpeg)
+
+![Guilherme palestrando 2](img/recap-02.jpeg)
+
+![Guilherme palestrando 3](img/recap-03.jpeg)
+
+![Douglas e Lucas palestrando 1](img/finops-01.jpeg)
+
+![Douglas e Lucas palestrando 2](img/finops-02.jpeg)
+
+![Douglas e Lucas palestrando 3](img/finops-03.jpeg)
+
+![Coffee-break](img/recap-03.jpeg)
+
+![Público do evento](img/publico-01.jpeg)
+
+![Palestrantes ao final do evento](img/palestrantes-01.jpeg)
