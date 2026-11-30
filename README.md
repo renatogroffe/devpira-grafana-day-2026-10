@@ -94,12 +94,11 @@ xxxxxxxxxxxx
 
 ![Painel 3](img/publico-04.jpeg)
 
+![Coffee-break 1](img/coffee-break-06.jpeg)
 
+![Coffee-break 1](img/coffee-break-05.jpeg)
 
-
-![Coffee-break](img/recap-03.jpeg)
-
-
+![Coffee-break 1](img/coffee-break-03.jpeg)
 
 xxxxxxxxxxxxxx
 
