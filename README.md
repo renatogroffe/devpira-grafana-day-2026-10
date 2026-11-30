@@ -103,3 +103,13 @@ Local: **Faculdade Anhanguera Piracicaba - Rua Santa Catarina, 1005 - Água Bran
 ![Ganhadores de brindes](img/encerramento-02.jpeg)
 
 ![Encerramento 2](img/encerramento-01.jpeg)
+
+![Banner Evento](img/banner-grafana-day-piracicaba.jpeg)
+
+![Banner Milton](img/banner-milton.jpeg)
+
+![Banner Renato](img/banner-renato.jpeg)
+
+![Banner Danrlei e Ezequiel](img/banner-danrlei-ezequiel.png)
+
+![Banner Painel](img/banner-painel.jpg)
