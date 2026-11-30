@@ -78,15 +78,11 @@ Local: **Faculdade Anhanguera Piracicaba - Rua Santa Catarina, 1005 - Água Bran
 
 ![Renato palestrando 3](img/renato-16.jpeg)
 
-xxx
+![Danrlei e Ezequiel palestrando 1](img/danrlei-ezequiel-05.jpeg)
 
-![Douglas e Lucas palestrando 1](img/finops-01.jpeg)
+![Danrlei e Ezequiel palestrando 2](img/danrlei-ezequiel-06.jpeg)
 
-![Douglas e Lucas palestrando 2](img/finops-02.jpeg)
-
-![Douglas e Lucas palestrando 3](img/finops-03.jpeg)
-
-xxxxxxxxxxxx
+![Danrlei e Ezequiel palestrando 3](img/danrlei-ezequiel-10.jpeg)
 
 ![Painel 1](img/painel-01.jpeg)
 
@@ -96,9 +92,9 @@ xxxxxxxxxxxx
 
 ![Coffee-break 1](img/coffee-break-06.jpeg)
 
-![Coffee-break 1](img/coffee-break-05.jpeg)
+![Coffee-break 2](img/coffee-break-05.jpeg)
 
-![Coffee-break 1](img/coffee-break-03.jpeg)
+![Coffee-break 3](img/coffee-break-03.jpeg)
 
 xxxxxxxxxxxxxx
 
