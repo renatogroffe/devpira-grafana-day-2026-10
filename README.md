@@ -72,13 +72,13 @@ Local: **Faculdade Anhanguera Piracicaba - Rua Santa Catarina, 1005 - Água Bran
 
 ![Milton palestrando 3](img/milton-14.jpeg)
 
+![Renato palestrando 1](img/renato-03.jpeg)
+
+![Renato palestrando 2](img/renato-07.jpeg)
+
+![Renato palestrando 3](img/renato-16.jpeg)
+
 xxx
-
-![Guilherme palestrando 1](img/recap-01.jpeg)
-
-![Guilherme palestrando 2](img/recap-02.jpeg)
-
-![Guilherme palestrando 3](img/recap-03.jpeg)
 
 ![Douglas e Lucas palestrando 1](img/finops-01.jpeg)
 
@@ -94,9 +94,15 @@ xxxxxxxxxxxx
 
 ![Painel 3](img/publico-04.jpeg)
 
-xxxxxxxxxxxxxx
+
+
 
 ![Coffee-break](img/recap-03.jpeg)
+
+
+
+xxxxxxxxxxxxxx
+
 
 ![Público do evento](img/publico-01.jpeg)
 
