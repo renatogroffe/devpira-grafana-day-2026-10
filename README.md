@@ -96,9 +96,10 @@ Local: **Faculdade Anhanguera Piracicaba - Rua Santa Catarina, 1005 - Água Bran
 
 ![Coffee-break 3](img/coffee-break-03.jpeg)
 
-xxxxxxxxxxxxxx
-
-
 ![Público do evento](img/publico-01.jpeg)
 
-![Palestrantes ao final do evento](img/palestrantes-01.jpeg)
+![Encerramento 1](img/palestrantes-01.jpeg)
+
+![Ganhadores de brindes](img/encerramento-02.jpeg)
+
+![Encerramento 2](img/encerramento-01.jpeg)
