@@ -60,7 +60,13 @@ Local: **Faculdade Anhanguera Piracicaba - Rua Santa Catarina, 1005 - Água Bran
 
 ---
 
-![Abertura](img/abertura-01.jpeg)
+![Abertura 1](img/abertura-07.jpeg)
+
+![Abertura 2](img/abertura-14.jpeg)
+
+![Abertura 7](img/abertura-23.jpeg)
+
+xxx
 
 ![Painel 1](img/painel-01.jpeg)
 
